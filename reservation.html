@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation de ticket - FC VOID</title>
+    <link rel="stylesheet" href="./style2.css">
+</head>
+<body>
+    <h1>Réservez votre place pour le match</h1>
+
+    <form action="#" method="post">
+        <div>
+            <label >Nom complet :</label>
+            <input type="text" id="nom" class="champ" required>
+        </div>
+
+        <div>
+            <label >Email :</label>
+            <input type="email" id="email"  class="champ" required>
+        </div>
+
+        <div>
+            <label >Téléphone :</label>
+            <input type="tel" id="telephone" class="champ">
+        </div>
+
+        <div>
+            <label >Match :</label>
+            <select  class="champ" required>
+                <option value="">-- Choisissez un match --</option>
+                <option value="raja">FC VOID vs Raja Club — 15/03/2025</option>
+                <option value="wydad">FC VOID vs Wydad AC — 22/03/2025</option>
+                <option value="asfar">FC VOID vs AS FAR — 05/04/2025</option>
+            </select>
+        </div>
+
+        <fieldset>
+            <legend>Catégorie de place :</legend>
+            <div>
+                <input type="radio"  required>
+                <label >Tribune</label>
+            </div> 
+            <div>
+                <input type="radio" required>
+                <label >Virage</label>
+            </div>
+            <div>
+                <input type="radio" required>
+                <label >Pelouse</label>
+            </div>
+        </fieldset>
+
+        <div>
+            <label >Nombre de tickets :</label>
+            <input type="number" id="nb_tickets"  min="1" max="10" value="1" class="champ" required>
+        </div>
+
+        <div>
+            <label >Commentaire :</label>
+            <textarea id="commentaire"  rows="4" class="champ"></textarea>
+        </div>
+
+        <div>
+            <input type="checkbox" id="cgv"  required>
+            <label >J'accepte les conditions générales</label>
+        </div>
+
+        <div>
+            <button type="submit" class="btn">Réserver mon ticket</button>
+        </div>
+    </form>
+        <script src="app.js"></script>
+
+</body>
+</html>
